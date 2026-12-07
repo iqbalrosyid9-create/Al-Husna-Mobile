@@ -649,7 +649,7 @@
       if (oldScript) oldScript.remove();
       const script = document.createElement('script');
       script.id = 'jsonp-jamaah-wali';
-      script.src = `${JAMAAH_API_URL}?callback=handleWaliJamaahSync&_t=${Date.now()}`;
+      script.src = `${JAMAAH_API_URL}?callback=handleWaliJamaahSync&nis=${encodeURIComponent(currentSantri.nis)}&_t=${Date.now()}`;
       document.body.appendChild(script);
     }
 
